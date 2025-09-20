@@ -1,54 +1,21 @@
 # Hospital-Management-System-C-
-#include <iostream>
-#include <fstream>
-#include <vector>
-#include <string>
-using namespace std;
 
-class Student {
-public:
-    int id;
-    string name;
-    int age;
+Project Name: Hospital Management System with Appointment Scheduling – C++ (OOP, File Handling, STL, Algorithms)
 
-    void input() {
-        cout << "Enter ID: "; cin >> id;
-        cin.ignore();
-        cout << "Enter Name: "; getline(cin, name);
-        cout << "Enter Age: "; cin >> age;
-    }
+Resume Description (Concise & Impactful):
+Developed a Hospital Management System to manage patients, doctors, and appointments efficiently. Implemented object-oriented programming, file handling, STL containers, and sorting/search algorithms to enable fast data retrieval and scheduling.
 
-    void display() {
-        cout << "ID: " << id << ", Name: " << name << ", Age: " << age << endl;
-    }
-};
+Key Features / Highlights:
 
-vector<Student> students;
+Managed patients’ records, doctor profiles, and appointment scheduling with conflict checks.
 
-void addStudent() {
-    Student s;
-    s.input();
-    students.push_back(s);
-    cout << "Student added successfully.\n";
-}
+Implemented search and sort functionalities using STL (vectors, maps) for quick lookups.
 
-void showStudents() {
-    for (auto &s : students) {
-        s.display();
-    }
-}
+Added priority-based appointment system to schedule urgent cases first.
 
-int main() {
-    int choice;
-    do {
-        cout << "\n1. Add Student\n2. Show Students\n3. Exit\nChoose: ";
-        cin >> choice;
-        switch(choice) {
-            case 1: addStudent(); break;
-            case 2: showStudents(); break;
-            case 3: cout << "Exiting...\n"; break;
-            default: cout << "Invalid choice.\n";
-        }
-    } while(choice != 3);
-    return 0;
-}
+Persistent storage using file handling, ensuring data remains after program exit.
+
+Designed menu-driven interface with input validation and error handling for robust operation.
+
+Technologies Used:
+C++, OOP, STL (vector, map), File Handling, Sorting & Searching Algorithms
